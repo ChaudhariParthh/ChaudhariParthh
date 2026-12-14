@@ -33,7 +33,6 @@ AI &amp; Data Science graduate passionate about Data Analytics, Cybersecurity, a
   <img src="https://cdn.simpleicons.org/numpy" alt="NumPy" title="NumPy" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/jupyter" alt="Jupyter" title="Jupyter" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/langchain" alt="LangChain" title="LangChain" height="48" width="48" />
-  <img src="https://cdn.simpleicons.org/seaborn" alt="Seaborn" title="Seaborn" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/opencv" alt="OpenCV" title="OpenCV" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/keras" alt="Keras" title="Keras" height="48" width="48" />
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@9/icons/openai.svg" alt="OpenAI" title="OpenAI" height="48" width="48" />
@@ -47,25 +46,20 @@ AI &amp; Data Science graduate passionate about Data Analytics, Cybersecurity, a
   <img src="https://cdn.simpleicons.org/splunk" alt="Splunk" title="Splunk" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/parrotsecurity" alt="Parrot OS" title="Parrot OS" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/googlecloud" alt="Google Cloud" title="Google Cloud" height="48" width="48" />
-  <img src="https://cdn.simpleicons.org/microsoftazure" alt="Azure" title="Azure" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/vercel" alt="Vercel" title="Vercel" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/netlify" alt="Netlify" title="Netlify" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/cloudflare" alt="Cloudflare" title="Cloudflare" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/supabase" alt="Supabase" title="Supabase" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/mongodb" alt="MongoDB" title="MongoDB" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/mysql" alt="MySQL" title="MySQL" height="48" width="48" />
-  <img src="https://cdn.simpleicons.org/oracle" alt="Oracle" title="Oracle" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/docker" alt="Docker" title="Docker" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/linux" alt="Linux" title="Linux" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/githubactions" alt="GitHub Actions" title="GitHub Actions" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/git" alt="Git" title="Git" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/github" alt="GitHub" title="GitHub" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/postman" alt="Postman" title="Postman" height="48" width="48" />
-  <img src="https://cdn.simpleicons.org/visualstudiocode" alt="VS Code" title="VS Code" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/notion" alt="Notion" title="Notion" height="48" width="48" />
-  <img src="https://cdn.simpleicons.org/lovable" alt="Lovable" title="Lovable" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/cursor" alt="Cursor IDE" title="Cursor IDE" height="48" width="48" />
-  <img src="https://cdn.simpleicons.org/antigravity" alt="Antigravity IDE" title="Antigravity IDE" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/stackblitz" alt="Bolt.new" title="Bolt.new" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/replit" alt="Replit" title="Replit" height="48" width="48" />
   <img src="https://cdn.simpleicons.org/trae" alt="Trae" title="Trae" height="48" width="48" />
@@ -73,7 +67,7 @@ AI &amp; Data Science graduate passionate about Data Analytics, Cybersecurity, a
 
 ## Featured Projects
 
-- [**BackendAtlas **](https://github.com/ChaudhariParthh/BackendAtlas)
+- [**BackendAtlas**](https://github.com/ChaudhariParthh/BackendAtlas)
   Everything Beyond Frontend
 - [**Auvren**](https://github.com/ChaudhariParthh/auvren)
   Your day. One call away.
